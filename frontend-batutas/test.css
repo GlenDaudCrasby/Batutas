@@ -1,0 +1,23 @@
+/* test.css — auto-tweaked theme tokens */
+:root {
+  --primary: #1619a2;
+  --accent: #7856da;
+  --bg: #be46da;
+  --text: #f8fafc;
+  --radius: 12px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.btn {
+  background: var(--primary);
+  color: var(--text);
+  border-radius: var(--radius);
+}
+
+.btn:hover {
+  background: var(--accent);
+}
